@@ -1,0 +1,7 @@
+{
+  "name": "mcp-token-demo",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node check.mjs" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.29.0", "express": "^5.0.0" }
+}
