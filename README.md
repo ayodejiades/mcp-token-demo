@@ -2,7 +2,7 @@
 
 A small MCP server with one risky tool, `place_trade`. Its description says it requires a token. The repository compares two ways of checking for that token:
 
-- `openCheck` is the check from [Drimer](https://github.com/ayodejiades/drimer/blob/HEAD/src/mcp/server.ts). It only runs when a secret has been set, so a server with no secret lets everybody in.
+- `openCheck` is the check [Drimer](https://github.com/ayodejiades/drimer/blob/d6c376412f3265082a3b6ea5a37e23ea2010dec4/src/mcp/server.ts) used until 31 December 2026. It only runs when a secret has been set, so a server with no secret lets everybody in.
 - `closedCheck` is the repaired version. It refuses unless a real secret has been set and the caller sent it.
 
 No real trades are placed. The tool only returns a line of text.
